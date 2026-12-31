@@ -4,6 +4,14 @@ TAQU GAME: ishlatilgan ochiq materiallar
 - 3D dvigatel: three.js, (c) 2010-2026 three.js authors, MIT. three-mesh-bvh, (c) 2018 Garrett Johnson, MIT.
 - Teksturalar va osmon: Poly Haven, CC0. https://polyhaven.com
 - Kampus konturi: (c) OpenStreetMap hissadorlari, ODbL. https://www.openstreetmap.org/copyright
+- Mashina modellari (mash/ papkasi): Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Telefon uchun yengillashtirildi, rangi va ayrim qismlari o'zgartirildi:
+  * "2016 Chevrolet Malibu 2.0 T Premier", Ddiaz Design. https://sketchfab.com/3d-models/2016-chevrolet-malibu-20-t-premier-fc07e847ec6c4dbaa02d53e1110a6dd7
+  * "chevrolet Cobalt ltz", uzb_rx7. https://sketchfab.com/3d-models/chevrolet-cobalt-ltz-6bbacfcb4c224acda978f5ee74554b58
+  * "Gentra", uzb_rx7. https://sketchfab.com/3d-models/gentra-99f158337e2741ac9af2848675f9128a
+  * "Daewoo Nexia 2 1.6L", blackhack0504. https://sketchfab.com/3d-models/daewoo-nexia-2-16l-e0cef0d0e07c4004baa390a685843124
+  * "Chevrolet Nexia3 Midnight", doniyorgroup. https://sketchfab.com/3d-models/chevrolet-nexia3-midnight-94522839a89a468f9cf422724ab7270c
+  * "Mo 57 Chevrolet-captiva-premier-2021", mohamedhussien. https://sketchfab.com/3d-models/mo-57-chevrolet-captiva-premier-2021-1ce9b9693d6b45d3833bd5d66ea126bc
+  * "2023 BYD Song Plus", Nazh Design. https://sketchfab.com/3d-models/2023-byd-song-plus-46546075cf4a40d4b75f010685168b9f
 
 Quyidagi MIT matni yuqoridagi uchala MIT loyihaga tegishli.
 

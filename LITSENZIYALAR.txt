@@ -3,7 +3,7 @@ TAQU GAME: ishlatilgan ochiq materiallar
 - Odam modellari va harakatlari: Microsoft Rocketbox, (c) 2020 Microsoft, MIT (o'lchami kichraytirilgan). https://github.com/microsoft/Microsoft-Rocketbox
 - 3D dvigatel: three.js, (c) 2010-2026 three.js authors, MIT. three-mesh-bvh, (c) 2018 Garrett Johnson, MIT.
 - Teksturalar va osmon: Poly Haven, CC0. https://polyhaven.com
-- Kampus konturi: (c) OpenStreetMap hissadorlari, ODbL. https://www.openstreetmap.org/copyright
+- Kampus konturi va Yunusobod xaritasi (binolar, ko'chalar, daraxtlar, metro kirishlari; shahar.json): (c) OpenStreetMap hissadorlari, ODbL. shahar.json ham ODbL shartida ochiq. https://www.openstreetmap.org/copyright
 - Mashina modellari (mash/ papkasi): Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Telefon uchun yengillashtirildi, rangi va ayrim qismlari o'zgartirildi:
   * "2016 Chevrolet Malibu 2.0 T Premier", Ddiaz Design. https://sketchfab.com/3d-models/2016-chevrolet-malibu-20-t-premier-fc07e847ec6c4dbaa02d53e1110a6dd7
   * "chevrolet Cobalt ltz", uzb_rx7. https://sketchfab.com/3d-models/chevrolet-cobalt-ltz-6bbacfcb4c224acda978f5ee74554b58

@@ -43,3 +43,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+OVOZLAR (ovoz/ypx.mp3, ovoz/xizmat.mp3)
+  Sun'iy ovozlar ElevenLabs (https://elevenlabs.io) xizmatida, bepul rejada yaratilgan. Faqat notijoriy foydalanish uchun.
+  Bular haqiqiy YPX xodimlarining ovozi emas.

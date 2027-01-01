@@ -18,6 +18,10 @@ TAQU GAME: ishlatilgan ochiq materiallar
   * "Mercedes Benz AMG GT", Yan Carvalho. https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9
   * "BMW M5 CS (F90)", fvrenbld. https://sketchfab.com/3d-models/bmw-m5-cs-f90-8f74fb3420e24213aaeea33dc99450a3
   * "Kia Sonet 2023", UZBEK 3D. https://sketchfab.com/3d-models/kia-sonet-2023-2404c3131b7e439ebb41d0d664044f15
+  * "Mercedes Benz Maybach S-Class 2022", ebayotorijano. https://sketchfab.com/3d-models/mercedes-benz-maybach-s-class-2022-0136f984222c4f83b3b913cef8258a81
+  * "Mercedes-Benz G-Class G63 AMG", pranav27. https://sketchfab.com/3d-models/mercedes-benz-g-class-g63-amg-fa70ea228e5749c2b4951a895385b055
+  * "Mercedes Benz V Class", Car2022. https://sketchfab.com/3d-models/mercedes-benz-v-class-61583f5c172f4e25a963e52e1e67c11a
+  * "Sport touring motorcycle", solid3DDD. https://sketchfab.com/3d-models/sport-touring-motorcycle-highpoly-3dmodel-9f2d59b4da1a44b491c49fee1d41c938
   * "Daewoo Nexia 2" (salon), Q.SARDOR. https://sketchfab.com/3d-models/daewoo-nexia-2-d416e61d3df443d8b021c094a54b6839
   * "1984 Mercedes 190E" (salon), Dave Love SketchFab. https://sketchfab.com/3d-models/1984-mercedes-190e-dc0799500bc4478296514b25a6541282
   * "2021 Chevrolet Tahoe RST-Police" (salon), David_Holiday. https://sketchfab.com/3d-models/2021-chevrolet-tahoe-rst-police-c18bbb58fafa41f18b168f3a2d980850

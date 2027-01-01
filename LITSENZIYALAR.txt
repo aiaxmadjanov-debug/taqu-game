@@ -16,7 +16,12 @@ TAQU GAME: ishlatilgan ochiq materiallar
   * "2021 Unmarked Chevrolet Tahoe Z71 Premier Unit", Emmanual Robinson, Jr.. https://sketchfab.com/3d-models/2021-unmarked-chevrolet-tahoe-z71-premier-unit-298b079768eb47948421a40a3311868b
   * "[FREE] BMW M3 E30", Martin Trafas. https://sketchfab.com/3d-models/free-bmw-m3-e30-ac3c7013434e403e8faff87948caf422
   * "Mercedes Benz AMG GT", Yan Carvalho. https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9
-  * "2024 BMW M5 Sedan", Nazh Design ✔. https://sketchfab.com/3d-models/2024-bmw-m5-sedan-d61d5cadc7784d988a0b623ebcba3a9f
+  * "BMW M5 CS (F90)", fvrenbld. https://sketchfab.com/3d-models/bmw-m5-cs-f90-8f74fb3420e24213aaeea33dc99450a3
+  * "Kia Sonet 2023", UZBEK 3D. https://sketchfab.com/3d-models/kia-sonet-2023-2404c3131b7e439ebb41d0d664044f15
+  * "Daewoo Nexia 2" (salon), Q.SARDOR. https://sketchfab.com/3d-models/daewoo-nexia-2-d416e61d3df443d8b021c094a54b6839
+  * "1984 Mercedes 190E" (salon), Dave Love SketchFab. https://sketchfab.com/3d-models/1984-mercedes-190e-dc0799500bc4478296514b25a6541282
+  * "2021 Chevrolet Tahoe RST-Police" (salon), David_Holiday. https://sketchfab.com/3d-models/2021-chevrolet-tahoe-rst-police-c18bbb58fafa41f18b168f3a2d980850
+  * "Bmw E30" (salon), JakobOlbracht. https://sketchfab.com/3d-models/bmw-e30-6ba5d67b2a244a23abfbeb2c5ff14e2e
   * "Mercedes E Class W212", Peter_D. https://sketchfab.com/3d-models/mercedes-e-class-w212-119c5e10733142b197aa53b86f6aeb04
   * "Mercedes Benz 190", diw3d. https://sketchfab.com/3d-models/mercedes-benz-190-004b5ef0bc1d4a42940e95bffd01f64e
 
